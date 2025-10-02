@@ -1148,7 +1148,7 @@
             </div>
         </div>
     </div>
-    <div>v7.5</div>
+    <div>v2.5</div>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
             integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
             crossorigin=""></script>
@@ -4157,7 +4157,7 @@
                     const col2 = margin + (contentWidth - qrSize - 5) / 2;
                     
                     doc.text(`Nombre: ${currentUser.value.nombre}`, col1, yPos);
-                    doc.text(`Cédula: ${currentUser.value.ci}`, col2, yPos);
+                    doc.text(` `, col2, yPos);
                     yPos += 7;
                     
                     doc.text(`Código: ${currentUser.value.codigo}`, col1, yPos);
